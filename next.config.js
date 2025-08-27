@@ -16,7 +16,7 @@ module.exports = {
       },
       {
         protocol: 'https',
-        hostname: 'sprint-be-project.s3.ap-northeast-2.amazonaws.com',
+        hostname: 'nb04-how-do-i-look-team4.onrender.com',
       },
     ],
   },
